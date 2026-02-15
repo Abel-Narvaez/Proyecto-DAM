@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "427854866214",
+    "project_id": "recetarioapp-38736",
+    "storage_bucket": "recetarioapp-38736.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427854866214:android:9a5aa752225b4fe18a43e7",
+        "android_client_info": {
+          "package_name": "pe.edu.cibertec.myfirebaseapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "427854866214-rid44e5eitdddubnijrq0nko7vv6iv8h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLjbk0JBfUW-fxeRqNILbaJq_QnFgL4LM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "427854866214-rid44e5eitdddubnijrq0nko7vv6iv8h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Estos IDs deben coincidir con destinations del nav_graph -->
+        <item
+            android:id="@+id/homeFragment"
+            android:title="Inicio" />
+
+        <item
+            android:id="@+id/publicoFragment"
+            android:title="Público" />
+
+        <item
+            android:id="@+id/loginFragment"
+            android:title="Login" />
+
+        <item
+            android:id="@+id/registerFragment"
+            android:title="Registrarse" />
+
+        <!-- Logout es ACCIÓN, no destination -->
+        <item
+            android:id="@+id/nav_logout"
+            android:title="Cerrar sesión" />
+    </group>
+
+</menu>

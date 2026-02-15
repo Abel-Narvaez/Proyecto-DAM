@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- BASE requerido por AAPT -->
+    <style name="ShapeAppearanceOverlay" />
+
+    <!-- Tu namespace -->
+    <style name="ShapeAppearanceOverlay.App" />
+
+    <!-- Rounded image -->
+    <style name="ShapeAppearanceOverlay.App.RoundedImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>
